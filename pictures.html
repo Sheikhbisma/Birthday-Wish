@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday | Pictures Section</title>
+    <!-- bootstrap cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<style>
+    body {
+background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    }
+
+    .memory h1 {
+        font-size: 3rem;
+        font-weight: bold;
+        text-transform: capitalize;
+        padding-top: 40px;
+        text-align: center;
+        background: linear-gradient(45deg, #ff80ab, #b388ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    .container{
+        animation: fade 2s ease-in;
+    }
+@keyframes fade{
+    0%{
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+    .card-slider {
+  display: flex;
+  gap: 15px;
+  white-space: nowrap;
+  scroll-behavior: smooth;
+  overflow-x: auto;
+  padding: 25px;
+  background: linear-gradient(135deg, #ffe4f1, #ffffff);
+  border-radius: 15px;
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.05);
+  margin-top: 50px;
+}
+
+/* Card Styling */
+.card-slider .card {
+  min-width: 220px;
+  flex: 0 0 auto;
+  text-align: center;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  padding: 15px;
+  
+  position: relative;
+  overflow: hidden;
+}
+
+.card-slider .card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Image styling */
+.card-slider .card .img {
+  height: 200px;
+  width: 200px;
+  margin: auto;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(92, 83, 76, 0.4);
+}
+
+.card-slider .card img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card-slider .card:hover img {
+  transform: scale(1.1);
+}
+.container a{
+    text-decoration: none;
+}
+.container button {
+        padding: 12px 35px;
+        display: block;
+  margin: 40px auto 0 auto;
+        font-size: 1rem;
+        letter-spacing: 1px;
+        font-weight: bold;
+        border-radius: 30px;
+        border: none;
+        cursor: pointer;
+        background: linear-gradient(135deg, #ff6ec4, #7873f5);
+        color: white;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+    }
+
+    /* Hover effect */
+    .container button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+        background: linear-gradient(135deg, #ff9ec3, #b19cd9);
+    }
+
+/* For Webkit Browsers */
+::-webkit-scrollbar {
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #ffe4f1; /* light pink track */
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #ff80ab, #e040fb); /* pink → purple thumb */
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #ff4081, #d500f9);
+}
+
+.card-slider .card h2{
+    margin-top: 40px;
+    font-weight: bold;
+  font-size: 1.5rem;
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+</style>
+
+<body>
+
+    <div class="memory">
+        <h1>Mirror Of Memories</h1>
+        <!-- container start -->
+        <div class="container">
+            <!-- card-slider start -->
+            <div class="card-slider">
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-1.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-2.webp" alt="" class="img-fluid">
+
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-3.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-4.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-5.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-6.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-7.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-8.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-9.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-10.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-11.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+                <div class="card">
+                    <div class="img">
+                        <img src="assets/card-12.jpg" alt="" class="img-fluid">
+                    </div>
+                    <h2>FOREVER💗</h2>
+                </div>
+            </div>
+            <!-- card-slider end -->
+            <a href="/index.html"><button class="text-center">Birthday Cake</button></a>
+        </div>
+        <!-- container end -->
+    </div>
+
+
+
+
+    <!-- bootstrap js buundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday | home page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&display=swap" rel="stylesheet">
+
+</head>
+<style>
+    body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        background: #ffc0cb;
+        backdrop-filter: blur(2px);
+    }
+
+    .cont {
+        width: 500px;
+        background: #fff;
+        /* semi-transparent glass */
+
+       border: 2px solid rgba(255, 105, 180, 0.8); /* pinkish border */
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.8),
+              0 0 30px rgba(187, 134, 252, 0.6); /* purple glow */
+        padding: 20px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+                color: rgb(253, 160, 175);
+
+    }
+
+    .cont h1 {
+
+        font-size: 1.7rem;
+        font-weight: bold;
+        text-transform: capitalize;
+        font-style: italic;
+        animation: fade 1.5s ease;
+    }
+@keyframes fade{
+    0%{
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+    .cont button {
+        padding: 12px 35px;
+        font-size: 1rem;
+        letter-spacing: 1px;
+        font-weight: bold;
+        border-radius: 30px;
+        border: none;
+        cursor: pointer;
+        background: linear-gradient(135deg, #ff6ec4, #7873f5);
+        color: white;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+        animation: fade 1.5s ease;
+    }
+
+    /* Hover effect */
+    .cont button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+        background: linear-gradient(135deg, #ff9ec3, #b19cd9);
+
+    }
+
+    .cont .para {
+        font-size: 1.5rem;
+        font-style: italic;
+        animation: fade 1.5s ease;
+    }
+</style>
+
+<body>
+    <div class="cont">
+        <h1>Happy birthday to My Best Friend🎂🎉</h1>
+        <p class="para">Special Woman In My Life💞💗</p>
+        <p style="font-size: 1.2rem; font-style: italic;         animation: fade 1.5s ease;
+">From endless laughs to unforgettable memories, life feels
+            brighter with you by my side. On your special day, I just want to remind you how much you mean to me.</p>
+        <a href="/pictures.html"><button>Bring Your Surprise</button></a>
+    </div>
+</body>
+
+</html>
